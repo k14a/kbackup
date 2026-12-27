@@ -1,5 +1,9 @@
 # kbackup
 
+> [!IMPORTANT]
+> **kbackup は [KintoneNetLibrary](https://github.com/k14a/KintoneNetLibrary) の [`tools/kbackup`](https://github.com/k14a/KintoneNetLibrary/tree/develop/tools/kbackup) に移動しました。**
+> このリポジトリは更新しません。最新のソースと使い方は移動先を、不具合の報告は [KintoneNetLibrary の Issue](https://github.com/k14a/KintoneNetLibrary/issues) を使ってください。
+
 ## 1. Overview（概要）
 
 kbackup は、Kintone のレコードとフィールド情報をバックアップするための軽量 CLI ツールです。
